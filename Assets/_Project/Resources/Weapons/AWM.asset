@@ -10,10 +10,20 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: aedf85ce3f50b78458278bbd6865a351, type: 3}
-  m_Name: Sniper
+  m_Name: AWM
   m_EditorClassIdentifier: 
-  name: Avp
+  weaponName: AWM
   type: Sniper
-  rate: 1
-  damage: 67
-  range: 7
+  fireMode: 0
+  fireRate: 0.7
+  damage: 120
+  range: 70
+  pellets: 1
+  spreadDeg: 0.1
+  aoeRadius: 0
+  magSize: 5
+  reserveAmmo: 25
+  reloadTime: 3.2
+  icon: {fileID: 0}
+  fireSound: {fileID: 0}
+  reloadSound: {fileID: 0}

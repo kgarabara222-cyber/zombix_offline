@@ -209,7 +209,9 @@ namespace Player
             string wName = playerWeapon.GetWeaponName();
             string result = "";
             if (wName == "Glock" || wName == "Deagle") result = "W1_";
-            if (wName == "Ak47" || wName == "M4" || wName == "Avp") result = "W2_";
+            if (wName == "Ak47" || wName == "M4" || wName == "Avp" ||
+                wName == "Vector" || wName == "SPAS12" || wName == "AWM" ||
+                wName == "Minigun" || wName == "RPG") result = "W2_";
             //if (player.isAttack) result = "shoot_";
             return result;
         }

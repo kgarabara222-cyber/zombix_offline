@@ -10,10 +10,20 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: aedf85ce3f50b78458278bbd6865a351, type: 3}
-  m_Name: M4
+  m_Name: RPG
   m_EditorClassIdentifier: 
-  name: M4
-  type: Mashinegun
-  rate: 2
-  damage: 25
-  range: 6
+  weaponName: RPG
+  type: Sniper
+  fireMode: 0
+  fireRate: 0.5
+  damage: 150
+  range: 40
+  pellets: 1
+  spreadDeg: 0
+  aoeRadius: 4
+  magSize: 1
+  reserveAmmo: 5
+  reloadTime: 3.5
+  icon: {fileID: 0}
+  fireSound: {fileID: 0}
+  reloadSound: {fileID: 0}

@@ -12,8 +12,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aedf85ce3f50b78458278bbd6865a351, type: 3}
   m_Name: Deagle
   m_EditorClassIdentifier: 
-  name: Deagle
+  weaponName: Deagle
   type: Deagle
-  rate: 1.43
-  damage: 25
-  range: 4
+  fireMode: 0
+  fireRate: 2
+  damage: 45
+  range: 12
+  pellets: 1
+  spreadDeg: 1
+  aoeRadius: 0
+  magSize: 7
+  reserveAmmo: 56
+  reloadTime: 2
+  icon: {fileID: 0}
+  fireSound: {fileID: 0}
+  reloadSound: {fileID: 0}

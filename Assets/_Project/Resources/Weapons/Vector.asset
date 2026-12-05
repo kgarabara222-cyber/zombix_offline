@@ -10,10 +10,20 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: aedf85ce3f50b78458278bbd6865a351, type: 3}
-  m_Name: Glock
+  m_Name: Vector
   m_EditorClassIdentifier: 
-  name: Glock
-  type: Pistol
-  rate: 2
-  damage: 10
-  range: 5
+  weaponName: Vector
+  type: Mashinegun
+  fireMode: 1
+  fireRate: 18
+  damage: 14
+  range: 16
+  pellets: 1
+  spreadDeg: 3
+  aoeRadius: 0
+  magSize: 33
+  reserveAmmo: 231
+  reloadTime: 1.8
+  icon: {fileID: 0}
+  fireSound: {fileID: 0}
+  reloadSound: {fileID: 0}
